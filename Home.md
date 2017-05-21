@@ -1,6 +1,6 @@
 Based on https://en.wikipedia.org/wiki/Chaos_game.
 
-Pretty pictures:
+# Pretty pictures:
 
 ###Triangle boundary, gradually decreasing the jump distance of a point:
 ![](https://i.gyazo.com/5424c4e503eba4b43b1d768115e8a843.gif)
